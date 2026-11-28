@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "breadboardhub": {
+      "url": "https://www.breadboardhub.com/api/mcp"
+    }
+  }
+}
