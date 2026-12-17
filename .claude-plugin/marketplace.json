@@ -1,0 +1,14 @@
+{
+  "name": "breadboardhub",
+  "description": "breadboardhub: electronics tools for AI assistants (circuit simulator, designer, calculators, Verilog).",
+  "owner": {
+    "name": "breadboardhub"
+  },
+  "plugins": [
+    {
+      "name": "breadboardhub",
+      "source": "./",
+      "description": "Check, simulate and design electronic circuits, Arduino projects and Verilog in a real simulator."
+    }
+  ]
+}
