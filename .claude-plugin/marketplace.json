@@ -1,5 +1,6 @@
 {
   "name": "breadboardhub",
+  "description": "breadboardhub: electronics tools for AI assistants (circuit simulator, designer, calculators, Verilog).",
   "owner": {
     "name": "breadboardhub"
   },
