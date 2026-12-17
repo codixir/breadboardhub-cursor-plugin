@@ -1,0 +1,13 @@
+{
+  "name": "breadboardhub",
+  "owner": {
+    "name": "breadboardhub"
+  },
+  "plugins": [
+    {
+      "name": "breadboardhub",
+      "source": "./",
+      "description": "Check, simulate and design electronic circuits, Arduino projects and Verilog in a real simulator."
+    }
+  ]
+}
